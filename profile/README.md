@@ -18,3 +18,10 @@
   <img src="assets/stack-v3.svg" alt="PHP · Laravel · React · TypeScript · MySQL · PostgreSQL · Tailwind · Docker" width="820">
 </p>
 
+<p align="center">
+  <img src="assets/divisor-angular-v3.svg" alt="" width="100%">
+</p>
+
+<p align="center">
+  <sub><a href="https://axora.com.mx/privacidad">Aviso de privacidad</a> · <a href="https://axora.com.mx/terminos">Términos y condiciones</a> · <a href="https://status.axora.com.mx">Estado de los servicios</a></sub>
+</p>
