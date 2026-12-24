@@ -1,6 +1,8 @@
 <p align="center">
-  <img src="assets/banner-animado-v10.svg" alt="Axora Software Solutions" width="100%">
+  <img src="assets/banner-animado-v11.svg" alt="Axora Software Solutions" width="100%">
 </p>
+
+<br>
 
 <p align="center">
   <a href="https://axora.com.mx"><img src="assets/boton-sitio-v3.svg" alt="Sitio web — axora.com.mx" width="290"></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="mailto:contacto@axora.com.mx"><img src="assets/boton-contacto-v3.svg" alt="Contacto — contacto@axora.com.mx" width="290"></a>
