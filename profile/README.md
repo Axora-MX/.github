@@ -7,11 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://axora.com.mx"><img src="assets/boton-sitio-v3.svg" alt="Sitio web — axora.com.mx" width="290"></a>&nbsp;<a href="mailto:contacto@axora.com.mx"><img src="assets/boton-contacto-v3.svg" alt="Contacto — contacto@axora.com.mx" width="290"></a>
-</p>
-
-<p align="center">
-  <sub><a href="https://status.axora.com.mx">Estado de los servicios · status.axora.com.mx</a></sub>
+  <a href="https://axora.com.mx"><img src="assets/boton-sitio-v3.svg" alt="Sitio web — axora.com.mx" width="290"></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="mailto:contacto@axora.com.mx"><img src="assets/boton-contacto-v3.svg" alt="Contacto — contacto@axora.com.mx" width="290"></a>
 </p>
 
 <p align="center">
