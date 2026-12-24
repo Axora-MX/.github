@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner-espacial-v5.svg" alt="Axora Software Solutions" width="100%">
+  <img src="assets/banner-animado-v6.svg" alt="Axora Software Solutions" width="100%">
 </p>
 
 <p align="center">
