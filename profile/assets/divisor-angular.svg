@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 44" width="1200" height="44" role="img" aria-label="Divisor Axora">
+<polygon points="0,18 470,18 510,30 690,30 730,18 1200,18 1200,26 730,26 690,38 510,38 470,26 0,26" fill="#27272a"/>
+<polygon points="520,8 680,8 700,22 680,36 520,36 500,22" fill="#FE3250"/>
+<circle cx="600" cy="22" r="5" fill="#fff"><animate attributeName="r" values="4;7;4" dur="2s" repeatCount="indefinite"/></circle>
+</svg>

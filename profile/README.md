@@ -1,20 +1,25 @@
 <p align="center">
-  <img src="axora-logo.svg" alt="Axora Software Solutions" width="320">
+  <img src="assets/banner-espacial.svg" alt="Axora Software Solutions — Sitios y tiendas que venden" width="100%">
 </p>
 
-# Axora Software Solutions
+<p align="center">
+  <strong>Presencia digital para PyMEs en México:</strong> sitios y tiendas pensados para captar contactos y pedidos, con medición y cuidado mensual.
+</p>
 
-Sitios y tiendas que venden para PyMEs en México. Diseñamos y desarrollamos presencia digital pensada para captar contactos y pedidos, con medición de resultados y cuidado mensual para que cada sitio siga funcionando y mejorando.
+<p align="center">
+  <a href="https://axora.com.mx"><img src="assets/boton-sitio.svg" alt="Sitio web — axora.com.mx" width="300"></a>
+  <a href="https://status.axora.com.mx"><img src="assets/boton-estado.svg" alt="Estado de los servicios — status.axora.com.mx" width="300"></a>
+  <a href="mailto:contacto@axora.com.mx"><img src="assets/boton-contacto.svg" alt="Contacto — contacto@axora.com.mx" width="300"></a>
+</p>
 
-## Qué hacemos
+<p align="center">
+  <img src="assets/divisor-angular.svg" alt="" width="100%">
+</p>
 
-- **Sitios que venden:** páginas de negocio diseñadas para convertir visitas en contactos por WhatsApp, llamadas y formularios.
-- **Tiendas en línea:** catálogos y comercio electrónico con pagos, pedidos y operación diaria simplificada.
-- **Medición y cuidado mensual:** analítica, mantenimiento, respaldos y mejoras continuas.
-- **Expansión:** sistemas administrativos, automatización e integración de herramientas conforme el negocio crece.
+<p align="center">
+  <img src="assets/stack.svg" alt="PHP · Laravel · React · TypeScript · MySQL · PostgreSQL · Tailwind · Docker" width="760">
+</p>
 
-## Enlaces
-
-- Sitio web: [axora.com.mx](https://axora.com.mx)
-- Estado de los servicios: [status.axora.com.mx](https://status.axora.com.mx)
-- Contacto: [contacto@axora.com.mx](mailto:contacto@axora.com.mx)
+<p align="center">
+  <img src="assets/pasto.svg" alt="Axora Software Solutions · México" width="100%">
+</p>
