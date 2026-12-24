@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner-espacial-v4.svg" alt="Axora Software Solutions" width="100%">
+  <img src="assets/banner-espacial-v5.svg" alt="Axora Software Solutions" width="100%">
 </p>
 
 <p align="center">
@@ -22,6 +22,3 @@
   <img src="assets/stack-v3.svg" alt="PHP · Laravel · React · TypeScript · MySQL · PostgreSQL · Tailwind · Docker" width="820">
 </p>
 
-<p align="center">
-  <img src="assets/pasto-v4.svg" alt="Axora Software Solutions · México" width="100%">
-</p>
