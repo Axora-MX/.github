@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/divisor-angular-v3.svg" alt="" width="100%">
+  <img src="assets/divisor-angular-v4.svg" alt="" width="100%">
 </p>
 
 <p align="center">
