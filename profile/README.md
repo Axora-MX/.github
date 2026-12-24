@@ -3,15 +3,7 @@
 </p>
 
 <p align="center">
-  <strong>Presencia digital para PyMEs en México:</strong> sitios y tiendas pensados para captar contactos y pedidos, con medición y cuidado mensual.
-</p>
-
-<p align="center">
   <a href="https://axora.com.mx"><img src="assets/boton-sitio-v3.svg" alt="Sitio web — axora.com.mx" width="290"></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="mailto:contacto@axora.com.mx"><img src="assets/boton-contacto-v3.svg" alt="Contacto — contacto@axora.com.mx" width="290"></a>
-</p>
-
-<p align="center">
-  <img src="assets/divisor-angular-v3.svg" alt="" width="100%">
 </p>
 
 <p align="center">
@@ -20,6 +12,10 @@
 
 <p align="center">
   <img src="assets/divisor-angular-v3.svg" alt="" width="100%">
+</p>
+
+<p align="center">
+  <strong>Presencia digital para PyMEs en México:</strong> sitios y tiendas pensados para captar contactos y pedidos, con medición y cuidado mensual.
 </p>
 
 <p align="center">
