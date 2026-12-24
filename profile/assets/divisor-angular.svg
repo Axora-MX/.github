@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 44" width="1200" height="44" role="img" aria-label="Divisor Axora">
-<polygon points="0,18 470,18 510,30 690,30 730,18 1200,18 1200,26 730,26 690,38 510,38 470,26 0,26" fill="#27272a"/>
-<polygon points="520,8 680,8 700,22 680,36 520,36 500,22" fill="#FE3250"/>
-<circle cx="600" cy="22" r="5" fill="#fff"><animate attributeName="r" values="4;7;4" dur="2s" repeatCount="indefinite"/></circle>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 36" width="1200" height="36" role="img" aria-label="">
+<polygon points="0,16 500,16 530,26 670,26 700,16 1200,16 1200,20 700,20 670,30 530,30 500,20 0,20" fill="#26262e"/>
+<polygon points="588,6 612,6 622,18 612,30 588,30 578,18" fill="#1b1b21" stroke="#34343e" stroke-width="1.5"/>
+<circle cx="600" cy="18" r="3.5" fill="#FE3250"><animate attributeName="opacity" values="1;.35;1" dur="2.4s" repeatCount="indefinite"/></circle>
 </svg>

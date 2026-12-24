@@ -7,9 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://axora.com.mx"><img src="assets/boton-sitio.svg" alt="Sitio web — axora.com.mx" width="300"></a>
-  <a href="https://status.axora.com.mx"><img src="assets/boton-estado.svg" alt="Estado de los servicios — status.axora.com.mx" width="300"></a>
-  <a href="mailto:contacto@axora.com.mx"><img src="assets/boton-contacto.svg" alt="Contacto — contacto@axora.com.mx" width="300"></a>
+  <a href="https://axora.com.mx"><img src="assets/boton-sitio.svg" alt="Sitio web — axora.com.mx" width="290"></a>&nbsp;<a href="https://status.axora.com.mx"><img src="assets/boton-estado.svg" alt="Estado de los servicios — status.axora.com.mx" width="290"></a>&nbsp;<a href="mailto:contacto@axora.com.mx"><img src="assets/boton-contacto.svg" alt="Contacto — contacto@axora.com.mx" width="290"></a>
 </p>
 
 <p align="center">
@@ -17,7 +15,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/stack.svg" alt="PHP · Laravel · React · TypeScript · MySQL · PostgreSQL · Tailwind · Docker" width="760">
+  <img src="assets/stack.svg" alt="PHP · Laravel · React · TypeScript · MySQL · PostgreSQL · Tailwind · Docker" width="820">
 </p>
 
 <p align="center">
